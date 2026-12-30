@@ -1,0 +1,439 @@
+Chapter 1: Introduction to principles
+0:000 seconds[Music]
+0:066 secondsthe leadership principles here at Amazon have arguably been the most important part of our being able to scale our culture and Company the first 29 years
+0:1515 secondsthat we've been a company it's helped us grow to the number of people we have and the number of geographies that we're in in the number of diverse businesses that
+0:2222 secondswe're in and build together as just one culture and these leadership principles have been crafted very carefully over
+0:3030 secondsmany years and you'll note the leadership principles have a number of principles that are complimentary to one another and then some others that have
+0:3737 secondstension with one another and that's intentional and that's because in life and in work there there are things that
+0:4545 secondsare nuanced it's not simple you know how you want to behave but then life gets in the way and you have certain situations where there's at least a number of
+0:5454 secondsfactors at play where you have to navigate between them and so it's very much why the leadership principles are not something that you just memorize or
+1:021 minute, 2 secondsthat you just study for a couple hours or you try once or twice and you've got them I think of the leadership principles as a practice it's something
+1:111 minute, 11 secondsyou have to see in action it's something you have to see people who've done it a long time how they exercise the leadership principle it's something you have to try out yourself and see what
+1:201 minute, 20 secondsworks and doesn't work it's something you have to ask questions about it's something that you have to practice a lot and you actually it helps to see it
+1:281 minute, 28 secondsin person too where you can feel what it's like in the room when the leadership principles are practiced well or not I've been at the company now at
+1:351 minute, 35 secondsthis point for about 26 and a half years and I'm I'm getting better at the leadership principles I'm still working
+1:421 minute, 42 secondson it but it's every situation is a little bit different people change competitive Dynamics change products
+1:501 minute, 50 secondschange technology change and so the leadership principles are something you have to constantly work at and when they're applied well they're powerful
+1:581 minute, 58 secondsthey're unique to our culture and they're really worth trying to understand better and to practice more so that's what we're going to talk about
+Chapter 2: Customer obsession
+2:072 minutes, 7 secondstoday customer Obsession so leaders start with the customer and work backwards they work vigorously to earn
+2:142 minutes, 14 secondsand keep customer trust although leaders pay attention to competitors they obsess over customers I'm intentionally
+2:222 minutes, 22 secondsstarting with customer Obsession because frankly everything starts with the customer and works backwards from there at Amazon that's the way we think about
+2:302 minutes, 30 secondsour business and it's always been true it's always been palpable in the whole time that I've been here and it's part of what attracted me to Amazon 26 and a
+2:382 minutes, 38 secondshalf years ago which was you could really feel that this was a culture and a company that not just talked about doing right by customers but Walk That
+2:472 minutes, 47 secondsWalk we're all customers of so many businesses and we all know what we're treated like and typically companies
+2:542 minutes, 54 secondstalk about being customer focused but rarely are and I really think Amazon has always been and you've seen it from the beginning up to now all sorts of
+3:023 minutes, 2 secondsexamples of that but you know I remember the First full year I was at Amazon one of the big debates that year was whether
+3:093 minutes, 9 secondsor not we should have customer reviews on books detail Pages we were a books only retailer at that point and the debate really was because Publishers
+3:183 minutes, 18 secondsdidn't want us to have customer reviews because some of them might be negative but the reality is if you're trying to help customers make the best possible
+3:273 minutes, 27 secondsdecision for themselves on whether they want a or not having honest customer reviews is incredibly helpful so we decided to have those customer reviews
+3:353 minutes, 35 secondsand you can see that customer focus all the way up to today just look at what happened during the pandemic where we had this very uncertain economy where
+3:443 minutes, 44 secondsevery company in the world including Amazon was trying to save money however they could most technology companies looked at that environment and said
+3:523 minutes, 52 secondswe're going to find a way to extract every last dollar from our customers in this tight economy Amazon did the opposite in our Computing business in
+4:004 minutesAWS we proactively went to customers and tried to figure out how we could cost optimize for them where they could save money so they could redeploy that money
+4:094 minutes, 9 secondsin the future on projects that actually could help their business and they could live to fight another day in a difficult economy that's pretty different and you
+4:174 minutes, 17 secondscan see it in the how we do our our product development here at the company as well we won't write lines of code until we do the working backwards
+4:254 minutes, 25 secondsdocuments a press release to make sure that if we built the product we know know that it's going to matter for customers and then a frequently asked
+4:334 minutes, 33 secondsquestions document where we really try and vet ahead of time all the things customers care about what problem are we trying to solve what will customers care
+4:414 minutes, 41 secondsmost about what will they be most disappointed about if we launch with this set of of features what will they love most all the things that make it
+4:504 minutes, 50 secondswork for customers that's what we're always trying to figure out now I have also seen over time sometimes people get confused about how competitors are
+4:594 minutes, 59 secondseconomics come into play when you think about the leadership principle of customer Obsession people wonder well if
+5:075 minutes, 7 secondsum am I being customer obsessed if I'm thinking about sustainability and economics of what I'm doing and you know
+5:145 minutes, 14 secondsof course many of us remember in the early 2000s the company Cosmo which promised one-hour delivery of videos to
+5:235 minutes, 23 secondsyour house they actually delivered a lot of ice cream to my house too by the way I I really enjoyed the service but it was not economic and the business lasted or year or two and then it was gone
+5:305 minutes, 30 secondsyou're not really doing right by customers over a long period of time if you get them excited about something that you can't sustain so of course you have to think about economics when
+5:385 minutes, 38 secondsyou're thinking about what you're building and and then some people ask well am I being customer obsessed if I think about what competitors have
+5:465 minutes, 46 secondsoffered and try to address something competitors have put out that customers like and the reality is that if you're trying to build the best possible
+5:545 minutes, 54 secondscustomer experience you have to be aware of what competitors are doing and if the competitors build something that we haven't by the way we're very inventive
+6:026 minutes, 2 secondsand we're very customer focused but we're not going to build every single new feature the customers love they going to be others that do so as well
+6:106 minutes, 10 secondsand if a competitor builds something that customers love we should be aware of it and we should be inspired by it and think about how we can improve our own customer experience with with what
+6:186 minutes, 18 secondswe learn from what competitors have done so we always are going to have to be aware of competitors and economics and building the best customer experience
+6:276 minutes, 27 secondsbut we're going to spend most of our waking hour is focused on what we know customers care most about and the reality is that everybody at this
+6:356 minutes, 35 secondscompany has not just the freedom but really the expectation to look at what customers want and figure out how we can
+6:426 minutes, 42 secondsbe better and better for them every day are right a lot leaders are right a
+Chapter 3: Are right, a lot
+6:516 minutes, 51 secondslot they have strong judgment and good instincts they seek diverse perspectives and work to disconfirm their beliefs the
+6:586 minutes, 58 secondsright a lot leadership principle is very much proxy for judgment and the truth is that you can do a lot of things right but if you
+7:077 minutes, 7 secondsmake the wrong decisions on really the key questions we have to answer for ourselves for customer experience in the business you're going to have an issue
+7:157 minutes, 15 secondsand we operate in high areas of ambiguity in many of the businesses that Amazon pursues we're the first to Market
+7:227 minutes, 22 secondsor we're inventing in that space or even when we've built a business that works well we're constantly trying to figure out how to keep changing and improving
+7:307 minutes, 30 secondsthe customer experience so we always deal in areas that have lots of ambiguity lots of noise around it and we
+7:387 minutes, 38 secondshave to be great at this company at sifting through all the different noise and finding the signal and what really
+7:457 minutes, 45 secondsmatters for customers and I remember when we first put this leadership principle in place people often got it wrong and what people misinterpreted was
+7:547 minutes, 54 secondsthey thought well if I'm really great at the leadership principle of being right a lot it means when we're debating something my idea has to be one the one
+8:038 minutes, 3 secondsthat carries the day because after all I I would be right a lot and the reality is what we're all trying to do is we're
+8:128 minutes, 12 secondstrying to get to the best possible answer for customers whoever's idea it is and so what what we need to do when
+8:208 minutes, 20 secondswe're thinking about a hard issue is we need to get the right people in a room the right people to give feedback it's often why as Leaders we speak last in
+8:308 minutes, 30 secondsthe room we want everybody's input we want you know and a lot of times in those meetings what a lot of the leaders are doing is they're thinking about what
+8:378 minutes, 37 secondsthey going in opinion was and they're seeking to try and and find a different way you know I'm often questioning my
+8:458 minutes, 45 secondsclose most closely held beliefs on a particular topic to see are they really right is there another way to think about it can we do better for customers
+8:538 minutes, 53 secondsand so the key is to get the right people involved and giving feedback listen to the different perspectives
+9:009 minutesand then think about what is the best possible answer for customers and for the business it doesn't matter if it was your ID or not in many of the best
+9:089 minutes, 8 secondsmeetings I'm in I never even have to express an opinion they the team has sorted it out for themselves but all we care about is leaders is getting to the
+9:169 minutes, 16 secondsbest possible answer for customers that's our job invent and
+Chapter 4: Invent and simplify
+9:249 minutes, 24 secondssimplified leaders expect and require Innovation and invention from their teams and always find ways to simplify they are externally aware look for new
+9:339 minutes, 33 secondsideas from everywhere and are not limited by not invented here as we do new things we accept that we may be misunderstood for long periods of time
+9:429 minutes, 42 secondsfor a lot of companies who actually make it as a company they get through the startup stage and make it as a company they make it on the strength of a great
+9:509 minutes, 50 secondsInnovative idea however for a lot of those companies it actually becomes really difficult to invent something else new and they spend lots of time
+9:599 minutes, 59 secondsjust iterating in small ways on that original invention idea that made them as a business and it's actually difficult to sustain being successful
+10:0810 minutes, 8 secondsand how Dynamic a world we live in and how fast technology changes if you're not constantly inventing and Reinventing
+10:1510 minutes, 15 secondsand I think over the 29 years that we've started Amazon thus far we have been very Vigilant and very strong at
+10:2210 minutes, 22 secondscontinuing to invent and simplify across our business and in some cases it's been whole cloth invention you know
+10:3010 minutes, 30 secondspioneering AWS and cloud computing is a good example of that or pioneering a a digital book reader or a you know a a
+10:3910 minutes, 39 secondsdevice that does natural language understanding and automatic speech recognition um like what we did with devices for Alexa is another example and
+10:4710 minutes, 47 secondsin many other cases what we've done instead of whole cloth invention is just completely reinvented our existing business and the customer experience
+10:5510 minutes, 55 secondsassociated with it and a really good example of that is our Market Place business so in the late 90s or so what
+11:0311 minutes, 3 secondswe noticed being externally aware was that customers were really responding well to companies like eBay and half.com
+11:1011 minutes, 10 secondsthat had a lot of third-party sellers who were offering really broad selection and a variety of price points to customers and we debated very animatedly
+11:2011 minutes, 20 secondsinside the company whether we should have a Marketplace offering and the reasons that people were resistant to doing so at the time were in part
+11:2911 minutes, 29 secondsbecause we had all these relationships that we had set up with Distributors and Publishers and we didn't know whether they would be so keen and US allowing
+11:3711 minutes, 37 secondsthird-party sellers in the marketplace or on our website and then we also just couldn't really believe that anybody
+11:4511 minutes, 45 secondselse particularly third party sellers would take care of customers as well as we did and so we really fought this and and eventually we decided that we were
+11:5411 minutes, 54 secondsgoing to build a Marketplace offering because at the end of the day having much broader selection for customers and lower prices was better for customers
+12:0212 minutes, 2 secondsand we're always going to shade on what we think customers want most then we really struggled with the right implementation and what we started with
+12:0912 minutes, 9 secondswas trying to build an auctions website like eBay and that was a complete met too offering that failed miserably and then we said okay we'll take all our
+12:1812 minutes, 18 secondsthirdparty seller selection and we'll put it in a separate area of our website that we called zops and that's where all the third party selection will be but of
+12:2612 minutes, 26 secondscourse that turned out to be a cold ass back in a place where nobody wanted to go to and it wasn't until we came up
+12:3412 minutes, 34 secondswith the simplifying assumption that we will have all our thirdparty selection on the same detail Pages as our first
+12:4112 minutes, 41 secondsparty retail selection where all the traffic was which by the way in retrospect seems blindingly obvious but
+12:4812 minutes, 48 secondsthe time was a real aha for us until we made that simplifying assumption we did not have a Marketplace business and once
+12:5512 minutes, 55 secondswe did we actually found the marketplace offering really took off and that turned out to be a really good decision for customers um because they got much
+13:0413 minutes, 4 secondsbroader selection and even lower prices and for our business because about 65% of the units we sell today are Marketplace items so we have to
+13:1213 minutes, 12 secondsconstantly be pushing ourselves to invent and reinvent what's possible for
+Chapter 5: Think big
+13:1913 minutes, 19 secondscustomers think big thinking small is a self-fulfilling prophecy leaders create and communicate a bold direction that
+13:2713 minutes, 27 secondsinspires results they think differently and look around corners for ways to serve customers all of us have to be
+13:3513 minutes, 35 secondslooking around Co Corners we cannot be content with where we are part of being a great inventor is being able to look
+13:4213 minutes, 42 secondsaround corners and you have to constantly be asking what are the next big breakthroughs for customers what is a customer problem that needs solving
+13:5113 minutes, 51 secondslook at technology and and the technology that's around the corner how is that going to change the customer experience what are other companies
+13:5813 minutes, 58 secondsgoing to do that we know customers are going to love where we're going to want to be there first and we're going to want to deliver that for customers
+14:0414 minutes, 4 secondsearlier if you want to build a company that lasts over a hundred years that lasts all of us you cannot run the same
+14:1214 minutes, 12 secondsplaybook for decades at a time and what's interesting is even though that makes perfect sense to most people it still tends to be hard for people to
+14:2214 minutes, 22 secondschange to pursue a different tack than what they've been taking to take risks and that's where leaders who are great
+14:3014 minutes, 30 secondsat the think big leadership principle are so important and so important to our company and so important in business and if you look at the goals that we've
+14:3914 minutes, 39 secondstaken if you look at things like for years and years the way people expect to get products from our e-commerce
+14:4614 minutes, 46 secondsbusiness was over many days and taking that to a a model of no more than two days and then taking that to more often
+14:5414 minutes, 54 secondsone day and then taking that to same day and eventually with drones and what we're doing with prime a we we should be able to take it into a couple hours or
+15:0315 minutes, 3 secondsless that's very different or if you think about inventing the Next Generation infrastructure technology
+15:1115 minutes, 11 secondscapability with cloud computing and AWS or if you think about looking at the 400 to 500 million households in this world
+15:2015 minutes, 20 secondsthat do not have Broadband capabilities and giving them that connectivity or if you think about building the world's most helpful personal assistant or if
+15:2915 minutes, 29 secondsyou think about how we can reinvent the consumption of Automotive Products or if you think about what has been a hopeless
+15:3615 minutes, 36 secondsarea in this country for many years in healthcare and trying to reinvent that customer experience these are bold
+15:4315 minutes, 43 secondsinitiatives that are not simple to do and these types of initiatives require thinking big and it's it's what you do
+15:5215 minutes, 52 secondsif you want to serf customers better and it's part of what make not only makes Amazon unique but also gives us a unique
+15:5915 minutes, 59 secondsimpact in the world dive deep leaders operate at all
+Chapter 6: Dive deep
+16:0616 minutes, 6 secondslevels stay connected to the details audit frequently and are skeptical when metrics and anecdotes differ no task is
+16:1516 minutes, 15 secondsbeneath them you could argue that there is a bit of tension between the Strategic part of think big and the
+16:2316 minutes, 23 secondsdetail orientation of dive deep and often times people will say well which do you want you know do you want the Strategic part or do you want the detail
+16:3116 minutes, 31 secondspart and the answer of course is yes we want both Amazon is unique from other companies and that we expect our people
+16:3916 minutes, 39 secondsto not only be strategic but to be willing to roll up their sleeves and be great at getting into the details there
+16:4616 minutes, 46 secondsare so many people who can fill up loads of whiteboards around office rooms um with great ideas but who don't know how
+16:5516 minutes, 55 secondsto get the details of those ideas right and the reality it is that the details of any idea are what matters most that's
+17:0317 minutes, 3 secondswhat people actually see what customers actually see it's part of by the way why the narrative format that we write
+17:1117 minutes, 11 secondspapers and communicate in and the working backwards documents are so useful because it's you know whereas in a PowerPoint you can speak at a super
+17:2017 minutes, 20 secondshigh level and you don't have to get into the details it is hard to fake the details in a narrative and getting the details right really matters every every
+17:2917 minutes, 29 secondsproduct every business that I have ever been a part of or seen in Amazon have been made or broken by how great we were
+17:3717 minutes, 37 secondsat getting the details right for customers good leaders find mechanisms to inspect and audit the details and to
+17:4517 minutes, 45 secondsunderstand anecdotes and the right teams understand that the leaders who are who who are looking at what they're doing
+17:5317 minutes, 53 secondsand working with them on the details are doing so to help them to help them be right a lot and
+18:0018 minutesAchieve great results for customers and then the other piece is that with anecdotes there are often times
+18:0718 minutes, 7 secondsespecially at our size where you have these big metrics I'll take an example if you ever look at operational performance metrics things like
+18:1618 minutes, 16 secondsperformance against um uh service level agreements or error rates or latency you they're they're measured across really
+18:2518 minutes, 25 secondslarge numbers and they can look perfectly reasonable and then when you actually get into the details of it you
+18:3218 minutes, 32 secondsfind well you hear this anecdote that this customer was unhappy about something or you have a friend who told you that this didn't work out for them or you get an email from a customer who
+18:4018 minutes, 40 secondssays why is it is this the case and when you actually follow those anecdotes you find that there actually is a problem
+18:4918 minutes, 49 secondsthat may not be showing up in the broader metric because the we we cover so many people they don't register in the metric but at our scale even a 1%
+18:5818 minutes, 58 secondsimpact or half a percent impact is millions of people so follow the anecdotes inspect the details because
+19:0619 minutes, 6 secondsit's where you often find the real issues that can impact customers insist on the highest
+Chapter 7: Insist on highest standards
+19:1419 minutes, 14 secondsstandards leaders have relentlessly high standards many people may think these standards are unreasonably High leaders are continually raising the bar and
+19:2219 minutes, 22 secondsdrive their teams to deliver highquality products services and processes leaders ensure that defects do not get sent down the line and the problems are fixed so
+19:3119 minutes, 31 secondsthey stay fixed customers have very high expectations of us and they should and by the way it's where we've set the bar
+19:3819 minutes, 38 secondsand in this day and age it's it's it's essential it's it's so easy in this day and age for customers to switch to
+19:4519 minutes, 45 secondschange the internet makes that super simple and gives customers very good information and it means that you can't rest on what you've done for the last 10
+19:5419 minutes, 54 secondsyears the last 20 years historically we have had very high standards perhaps unreasonably high but it's the right
+20:0220 minutes, 2 secondslevel for what we're trying to accomplish and in my opinion having high standards is one of the most critical under underpinnings for teams I've
+20:1120 minutes, 11 secondsconstantly seen it Amazon I've seen it at Amazon I've seen it with friends I've seen it with with all sorts of kids and organizations I work with higher
+20:2020 minutes, 20 secondsexpectations lead to better results and as Leaders here and as individual contributors here as the business grows
+20:2920 minutes, 29 secondsand is the scope of what you all work on grows you can't be in every meeting and that means if you're able to in the
+20:3720 minutes, 37 secondsmeetings you're in set the expectations set the standards High model what good looks like it's highly leveraged because
+20:4620 minutes, 46 secondsit means that in the meetings that you can't be in all the people who see you model it in the other meetings you're in can take that to those meetings and can
+20:5520 minutes, 55 secondsspread it to the rest of the organization during the pandemic I feel like most companies had to relax their
+21:0221 minutes, 2 secondsstandards a little bit just to be able to get through what was such a difficult time and and probably for us too and I
+21:0921 minutes, 9 secondsthink that we've all been fighting the last couple years to get back to those almost unreasonable standards that we
+21:1721 minutes, 17 secondshad for several years and I would just say we've made a lot of progress but keep fighting that is a fight worth fighting it's it's what customers expect
+21:2621 minutes, 26 secondsto us from us and it's where they're going to gravitate toward the companies that keep increasing what's possible for customers and have those really high
+21:3421 minutes, 34 secondsexpectations deliver best for customers bias for Action speed matters
+Chapter 8: Bias for action
+21:4321 minutes, 43 secondsin business many decisions and actions are reversible and do not need extensive study we value calculated risk taken
+21:5121 minutes, 51 secondsspeed disproportionately matters in every business at every stage of the business you're in in every industry
+21:5921 minutes, 59 secondssegment that you're in at every size of company that you're in unless you have a monopoly and I don't know companies that exist as monopolies anymore speed really
+22:0922 minutes, 9 secondsmatters and there are some companies who get to a stage where they just believe they can't be fast and I saw this a lot
+22:1622 minutes, 16 secondsin my last job when I was managing the AWS business I met with many Enterprise CEOs who said look you don't understand
+22:2422 minutes, 24 secondswe can't move fast anymore we have security concerns we have compliance concerns concerns we've gotten really big we have a culture that's slow and
+22:3222 minutes, 32 secondsthe reality is that isn't true speed is not pre-ordained it is a leadership and a culture decision and if you want to
+22:4022 minutes, 40 secondsorganize and prioritize and you value speed you can move quickly even if you historically haven't and so you you know
+22:4822 minutes, 48 secondsyou have to think about decisions in a certain way most decisions that any organization takes can be characterized
+22:5622 minutes, 56 secondsas either oneway door or two-way door decisions and the the thing to think about is imagine walking through a door
+23:0423 minutes, 4 secondsthere are certain doors you can walk through where if you walk in the room and you've made a mistake you can walk right back through that door and no harm
+23:1223 minutes, 12 secondsand those are two-way doors and then there is a smaller number of decisions where if you walk through that
+23:2123 minutes, 21 secondsdoor maybe you can walk back through the door maybe you can't walk back through the door it would be very hard to walk back through that door and those are one
+23:2823 minutes, 28 secondsway do our decisions the overwhelming majority of decisions that we make all the time here at Amazon are two-way door
+23:3723 minutes, 37 secondsdecisions and those decisions should be made at the team level and you should make them quickly you should be thoughtful about them I wouldn't make
+23:4423 minutes, 44 secondsthem in a hairbrained way but you should make them quickly and if you get it wrong walk back through that door one
+23:5123 minutes, 51 secondsway door decisions as I said are going to be a very small number of those and those you should take time to think through carefully but most are two-way door decisions
+23:5923 minutes, 59 secondsthen you also have to have the right mindset and the right urgency about decisions don't take weeks to get done
+24:0724 minutes, 7 secondswhat could be done in days or hours and by the way that sounds super obvious and you would be surprised how often you find teams that take weeks to get things
+24:1724 minutes, 17 secondsdone that could be done in days or hours you have to have this idea in your head that we live in a world of closing windows and we had this um for the first
+24:2524 minutes, 25 secondsmany number of years of Amazon I think we still have in lots of places but where there's a closing window there's a land rush and if you think about the
+24:3424 minutes, 34 secondsareas in which we are building businesses and customer experiences we are competing against the most well-funded capable talented companies
+24:4224 minutes, 42 secondswho are all pursuing the same types of things that we're going after these are races and so you have to think of it like that like we are pursuing Clos
+24:5224 minutes, 52 secondsclosing windows types of opportunities and you want to show up every day every week thinking about how when I leave
+25:0025 minutesthis week will my customers be better off than when I started the week now is there a tension between having the
+25:0825 minutes, 8 secondshighest standards and having a bias for Action yes there can be a tension because the reality is in moving fast
+25:1625 minutes, 16 secondsyou can't launch a a subpar customer experience by the way launching a subpar customer experience also breaks the
+25:2525 minutes, 25 secondscustomer Obsession leadership principle and so just just like I said earlier leadership principles inherently have tension in them because you actually
+25:3425 minutes, 34 secondswant to be very um proficient and fantastic for customers across a lot of dimensions and sometimes those
+25:4225 minutes, 42 secondsDimensions will will intersect and conflict and part of our job part of the Nuance of leadership principles is to
+25:4925 minutes, 49 secondsfigure out how to find the right balance between them but you can be fast while still having high standards I've seen it for 29 years at the company so we need
+25:5825 minutes, 58 secondsto think of ourselves and this is the way I think about the company as being the world's biggest startup and that's the way we need to behave that's the way
+26:0626 minutes, 6 secondswe need to act and we need to keep asking ourselves why can't we move faster for customers
+Chapter 9: Ownership
+26:1526 minutes, 15 secondsownership leaders are owners they think long-term and don't sacrifice long-term value for short-term results they act on
+26:2326 minutes, 23 secondsbehalf of the entire company Beyond just their own team they never say that's not my job ownership that leadership
+26:3026 minutes, 30 secondsprinciple is a mindset and a way to behave and in many ways it's the most attitudinal of all these leadership
+26:3826 minutes, 38 secondsprinciples yes it means when you tell your team you've got something that you've got it and that you don't have to be be reminded constantly of getting it
+26:4726 minutes, 47 secondsdone but it also is a way of thinking about the business and the company it's more holistic and long term great owners
+26:5526 minutes, 55 secondsare always asking themselves what would I do if this were my personal money and we used to talk about this um anecdote a
+27:0527 minutes, 5 secondslot which is the difference between renters and owners so if you have an apartment and it's Christmas time and
+27:1227 minutes, 12 secondsyou buy a Christmas tree sometimes a renter will actually amazingly nail the Christmas tree into the wood floor you
+27:2127 minutes, 21 secondswould never do that if you own that apartment and those wood floors we have to think like owners I was speaking with
+27:3027 minutes, 30 secondsa young professional actually just a few weeks ago um and I was asking that person about their new job they don't work at
+27:3727 minutes, 37 secondsAmazon I was asking them about their new job and and and the store that they work in and um I was asking them if they had any ideas for how they could increase
+27:4627 minutes, 46 secondsthe revenue of the store that they're working in and they said well I'm not really that interested in that you know I don't get paid more if if I come up
+27:5327 minutes, 53 secondswith an idea for more Revenue I don't get a commission on that it's not really my area and I thought that's not ownership by the way this young person
+28:0128 minutes, 1 secondwill get this is this is a really young person but but my point is that's not how we think about ownership that's not
+28:0828 minutes, 8 secondswhat we want we want people who feel like owners who think about problems more holistically if they see an issue
+28:1628 minutes, 16 secondsand they don't know if it has an owner to resolve it they find that owner they don't just assume that Sarah or John has it if they see something that looks like
+28:2628 minutes, 26 secondsit's half finished or they don't know if there's going to be the right pass off to somebody they make sure that there is that pass off and if there isn't then
+28:3328 minutes, 33 secondsthey take care of it themselves owners Ure the problems are owned that they have a path to resolution and they drive it themselves if needed and when there's
+28:4228 minutes, 42 secondsa hard problem owners don't punt it for somebody else owners figure out how to pull a group of people together to find
+28:5028 minutes, 50 secondsthe right solution for customers they think about the the issues from an entire Co company perspective and they think about it long term that's what we
+28:5828 minutes, 58 secondswant in owners and that's what we expect fality accomplish more with less
+Chapter 10: Frugality
+29:0729 minutes, 7 secondsconstraints breed resourcefulness self-sufficiency and invention there are no extra points for growing headcount
+29:1329 minutes, 13 secondsbudget size or fixed expense when I last did a presentation on leadership principles to a large group of people
+29:2129 minutes, 21 secondswas about four years ago and when I got to this leadership principle I said frugality is pretty straightforward and on the face of it it is pretty
+29:3029 minutes, 30 secondsstraightforward but as I thought about it over the last four years we have hired so many new people who come from so many different backgrounds and
+29:3929 minutes, 39 secondscontexts that I thought it might be useful to just share how we really think about what frugality is there's a reason
+29:4629 minutes, 46 secondsthat we have door desks and we have always had door desks it's a signal to ourselves that we want to be Scrappy
+29:5329 minutes, 53 secondsthat we don't want extra garnishing that we we're trying to be as Frugal as possible there's a reason that our
+30:0030 minutesformer CFO Mark Peak um famously at an all company meeting said I'll bend over for a penny because when you build a
+30:1030 minutes, 10 secondscompany whose Foundation was based on a singled digigit operating margin retail
+30:1730 minutes, 17 secondsbusiness basis points matter all those things matter for a long time people thought we had a real business model disadvantage because we had this retail
+30:2530 minutes, 25 secondsbusiness that was a high volume relatively low margin business in fact some people may still think we have that
+30:3230 minutes, 32 secondsdisadvantage I think it's an advantage for all sorts of reasons but especially because constraints breed
+30:3930 minutes, 39 secondsresourcefulness and invention that has always been true and it also be breeds being great operators of high volume low
+30:4730 minutes, 47 secondsmargin businesses which very few companies are particularly very few technical companies I saw this fality
+30:5430 minutes, 54 secondscome into play many times um you know if I go back when we were starting AWS people forget we built S3 which is
+31:0331 minutes, 3 secondsour simple storage service and ec2 which is our elastic compute cloud with 13 person teams 13 person teams those were
+31:1331 minutes, 13 secondsboth built and I remember in the early days people would say to us well what do like this is not reasonable to expect to
+31:2231 minutes, 22 secondsbuild something great with 13 person teams I'm competing against companies who have teams 10 times the size of to this team and of course those teams
+31:3031 minutes, 30 secondsbuilt amazing pioneering still leading products because they had to be inventive you
+31:3831 minutes, 38 secondsknow constraints breed resourcefulness I also remember as we were scaling out AWS which is a huge logistical
+31:4631 minutes, 46 secondsbusiness that the fact that we had so many people who grew up in our retail business which is a very strong
+31:5331 minutes, 53 secondsoperating high volume relatively low margin business we were better at operating that type of business and
+32:0032 minutesfinding ways to to be more cost effective for customers than other technology companies when you save money
+32:0732 minutes, 7 secondson everything you do it means you can invest more in giving people customers lower prices and giving them more
+32:1532 minutes, 15 secondscapabilities now this all seems I think fairly logical particularly if you've lived in this culture for a long time
+32:2332 minutes, 23 secondsbut what's interesting is over the last several years as Amazon has become a much larger company I mean we're a company that has $500 billion do plus of
+32:3232 minutes, 32 secondsRevenue the numbers get so large that people almost get numb to some of these numbers I mean I remember when I had to
+32:3932 minutes, 39 secondsask for 50 people or a million dollars it felt like so much money and now I hear sometimes people saying things like
+32:4832 minutes, 48 secondswell I don't know it's only $100 million or you know to start this idea you know
+32:5332 minutes, 53 secondsI only need 65 70 people don't get numb to those numbers our very best people
+33:0233 minutes, 2 secondsour very best teams our very best businesses do more with less and if you work in a business that has more
+33:0933 minutes, 9 secondsgenerous margins than our retail business don't spend more just because you have margins to support it Be Frugal every bit you can save on you can give
+33:1833 minutes, 18 secondsback to customers in the form of lower prices and more capabilities and I would also say don't believe that the best way
+33:2533 minutes, 25 secondsto build your career and to develop your career is to have large teams that is not the case we want and value people
+33:3433 minutes, 34 secondswho build amazing customer experiences and amazing businesses as leanly as possible that's how we think about great people that's how we're going to think
+33:4233 minutes, 42 secondsabout in our promotion process and that's the way we want to operate together learn and be curious leaders
+Chapter 11: Learn and be curious
+33:5133 minutes, 51 secondsare never done learning and always seek to improve themselves they are curious about new possibilities and act to explore them this leadership principle
+33:5933 minutes, 59 secondsis arguably the one that I have seen most differentiate the people I've worked with a really long time and where they have grown their career
+34:0734 minutes, 7 secondssubstantially versus those that stayed stagnant and I would say that for some people at a certain point and I can't tell you why I have my own thesis but
+34:1534 minutes, 15 secondsbut at a certain point they find it too threatening or too difficult to keep learning and I will tell you that the
+34:2334 minutes, 23 secondssecond you think there's little left for you to learn is the second that you are unwinding as an individual and as a
+34:2934 minutes, 29 secondslearning professional you have to be ravenous and hungry to find ways to learn it's not easy to do even though if
+34:3934 minutes, 39 secondsyou have the right mindset it's quite simple to do you have to look at you have to think about the idea that you don't know everything and that there's a
+34:4734 minutes, 47 secondslot to learn and even if you've spent many months or Years Learning a certain area that it may flip upside down very quickly instead of that feeling
+34:5634 minutes, 56 secondsthreatening and scary you have to think about that as being part of the fun of what you do and by the way our jobs and our lives would be so much more boring
+35:0535 minutes, 5 secondsif we knew everything there was to know and so what you have to do is you have to think about you have to be honest at looking at a situation and what
+35:1235 minutes, 12 secondscustomers care about and you have to be um able to self assess and be self-aware what am I doing well and what's the team doing well and what do we need to get
+35:2135 minutes, 21 secondsbetter at and you have to think about what do you want to change and then you actually have to build a real plan to change there are actually a lot of
+35:3035 minutes, 30 secondspeople I know that are terrific about speaking about how they're going to learn what they've learned and what they're going to change who are really
+35:3735 minutes, 37 secondslousy to actually affecting the change you have to both have a plan on how you're going to change and then make that change but that is the difference
+35:4635 minutes, 46 secondsbetween often continuing to build great customer experiences and businesses and not and growing and not try to get
+35:5335 minutes, 53 secondsbetter even a little bit better every single day every single week that you come into
+Chapter 12: Backbone and commit
+36:0136 minutes, 1 secondwork have backbone disagree and commit leaders are obligated to respectfully challenge decisions when they disagree
+36:0836 minutes, 8 secondseven when doing so is uncomfortable or exhausting leaders have conviction and are tenacious they do not compromise for
+36:1536 minutes, 15 secondsthe sake of social cohesion once a decision is determined they commit Hol it at Amazon you are not just empowered
+36:2336 minutes, 23 secondsto speak up if you think we're doing something wrong for customers of the business you're expected to do so regardless of level I can tell you that
+36:3136 minutes, 31 secondsI get a lot of emails all the time from everybody at the company at every level about ideas they have and I value them and I appreciate them I Told You So is
+36:4036 minutes, 40 secondsan expression that's completely useless at Amazon because it's a failure one way or the other it's either I didn't speak
+36:4836 minutes, 48 secondsup when I was supposed to speak up and have backbone or that I'm not fully committing to the decision that we made
+36:5536 minutes, 55 secondsand disagreeing and committing we have this concept that we've talked about a long time in the company about social cohesion and social cohesion is this
+37:0437 minutes, 4 secondsnotion that people often will compromise with one another to get along and so the canonical example is you know you look
+37:1237 minutes, 12 secondsat a ceiling and one person says it's 10 feet and the other person says no it's 14 feet and they say let's compromise it's 12 feet well it's usually not 12
+37:2137 minutes, 21 secondsfeet you know there's usually some answer that's closer to the truth now most issues that we deal with
+37:2837 minutes, 28 secondsevery day are not as simplii simple as what I just said they're much more complicated much more nuanced but the point Remains the idea for us is to be
+37:3737 minutes, 37 secondstruth seeking we're not trying to compromise with one another to make each other feel better or to get along we are
+37:4437 minutes, 44 secondstrying to get to Truth for what matters to customers that's what we got to make decisions based on and then after
+37:5237 minutes, 52 secondswhatever debate we have on issues and some issues are so difficult that we debate it for across many meetings and many weeks but once we make that
+38:0138 minutes, 1 seconddecision we have to as a group disagree and commit and wholly commit to that decision even if you were on the other
+38:0938 minutes, 9 secondsside of what got decided to be pursued now this again seems fairly obvious but it's sometimes difficult because we hire
+38:1638 minutes, 16 secondssmart people and we hire people who have a lot of mission passion and it's hard to let go of what you think matters most for customers but at a certain point
+38:2538 minutes, 25 secondsbusinesses have to make decisions otherwise they can't move they they will be stagnant and once we make a decision we have to all get on board because the
+38:3438 minutes, 34 secondsthe areas that we're pursuing as businesses they have such large expanses with so many things to solve for
+38:4138 minutes, 41 secondscustomers with so many capable competitors that we need to focus all our energy rowing the same way so have
+38:4938 minutes, 49 secondsbackbone disagree and commit is a very important leadership principle to be great at earn trust
+Chapter 13: Earn trust
+38:5838 minutes, 58 secondsleaders listen attentively speak candidly and treat others respectfully they are vocally self-critical even when doing so is awkward or embarrassing
+39:0639 minutes, 6 secondsleaders do not believe their or their team's body odor smells of perfume they Benchmark themselves and their teams
+39:1439 minutes, 14 secondsagainst the best so people sometimes get this earned trust leadership principle wrong and they sometimes confuse it with
+39:2239 minutes, 22 secondsmeaning being nice to one another or having social cohesion or not challenging each other in meetings I won't challenge you if you don't challenge me or this person you know
+39:3139 minutes, 31 secondsisn't trustworthy because they challenge me a group of people that's wrong that's not what we mean what we mean by earn
+39:3839 minutes, 38 secondstrust is being honest authentic straightforward listening intently but challenging respectfully if you
+39:4739 minutes, 47 secondsdisagree and then delivering what you said you would so if you want to earn trust if you say you've got something
+39:5539 minutes, 55 secondsdeliver it if you think we're we're doing something wrong for customers of the business speak up if you own
+40:0440 minutes, 4 secondssomething and it's not going well own it say it's not going well be self-critical and fix it if you think we're not as
+40:1240 minutes, 12 secondsgood as we're saying we are Benchmark it use data and show us that we're not as good and vice versa sometimes I've seen
+40:1840 minutes, 18 secondsteams waste time by beating themselves up when they're actually better than they think use the data and show us I'll
+40:2740 minutes, 27 secondstell you a short story that's a personal story a little bit embarrassing but but I'll share it that I think is illustrative back in the would have been
+40:3540 minutes, 35 secondsin the early 2000s I was co-leading the marketing team and we were presenting our op1 our operating plan uh to the s
+40:4340 minutes, 43 secondsteam and back then we were still using PowerPoint presentations and we had a slide deck there was 220 slides if you can believe it it was like a six-hour
+40:5240 minutes, 52 secondsmeeting and I was presenting the first 80 slides or something like that and about 10 slides in Jeff interrupts
+41:0141 minutes, 1 secondme and he says all your numbers are wrong on this slide and I was taken a back and I said uh why do you say that
+41:0941 minutes, 9 secondsand within a few seconds of him starting to dissect these numbers I realized that he was right and that all the numbers on
+41:1841 minutes, 18 secondsthat page were wrong and I was of course um embarrassed and I said you're right those numbers are wrong and he said well
+41:2641 minutes, 26 secondswhy should I believe believe anything else in this presentation if those are wrong and I said well I hope you will because we have 210 more slides in this
+41:3541 minutes, 35 secondspresentation and you know it turned out that we didn't have any more errors like that in the rest of the presentation we got through it and it was it was very
+41:4241 minutes, 42 secondsgood learning experience but I didn't get done with that presentation and I wasn't resentful or mad at Jeff for pointing that out I learned a very
+41:5241 minutes, 52 secondsvaluable lesson on what it means to dive deep and what it means to have ownership over the detail in your presentations
+42:0042 minutesand I earn trust by owning it being vocally self-critical and actually getting better and improving it and
+42:0842 minutes, 8 secondsproviding a much better presentation and account for what was truth the next time I presented a much broader
+Chapter 14: Earth's best employer
+42:1642 minutes, 16 secondsgroup strive to be earth's best employer leaders work every day to create a safer more productive High performing more
+42:2542 minutes, 25 secondsdiverse and more just work environment they lead with empathy have fun at work and make it easy for others to have fun
+42:3242 minutes, 32 secondsleaders ask themselves are my fellow employees growing are they empowered are they ready for what's next leaders have a vision for and commitment to their
+42:4042 minutes, 40 secondsemployees personal success whether that be at Amazon or elsewhere this is one of our um newer two leadership principles
+42:4942 minutes, 49 secondsand it's really a leadership principle that's Broad and could be interpreted lots of different ways and indeed sometimes people do interpret a lot of
+42:5742 minutes, 57 secondsdifferent ways you know the as a company we can't decide to do to be all things and to do all things for everybody at
+43:0443 minutes, 4 secondsthe company and so there are times when employees will want us to pursue a certain Tack and and um you know and if we don't do it they say well if you're
+43:1243 minutes, 12 secondsreally earth's best employer you would have done that and of course you can't do all of those things so I thought I would tell you what I think of as the
+43:2043 minutes, 20 secondsbest possible place to work for employees I think that working at a place who whose mission is to make
+43:2943 minutes, 29 secondscustomers lives easier and better every day is very inspiring not just saying it but doing it walking that walk and then
+43:3843 minutes, 38 secondsa company that's willing to that not only makes customers lives better and easier every day but that is also able
+43:4543 minutes, 45 secondsand willing to do it on a very large scale if you think about the number of customers that you impact and then a
+43:5343 minutes, 53 secondscompany that's willing to invent and to invest to bet it's not as inspiring at
+44:0044 minutesleast to me to work at a company that's running the same playbook for many years at a time being willing to look at what customers care about and invent in their
+44:0944 minutes, 9 secondsbehalf is pretty inspiring and then being able to commit to those Investments for long periods of time not running away the first time you see any
+44:1844 minutes, 18 secondslack of traction or any problems really working through how to get to the right solution for customers and for the business and then doing all that at a
+44:2744 minutes, 27 secondsplace where you have a group of people that's smart passionate and motivated and trying to work together as a team
+44:3644 minutes, 36 secondsand has passion about the mission that we're pursuing together to me that's what constitutes a great place to work
+44:4544 minutes, 45 secondsand Amazon is very unusual in being so compelling in all those Dimensions now are the things that we can do better for
+44:5344 minutes, 53 secondsemployees to be a better place to work unquestionably and there's there's many of them ranging from um how we can make
+45:0045 minutesit even safer and our fulfillment Network for our employees to how we can um train and and and improve our
+45:0845 minutes, 8 secondsmanagers so they develop our our teammates careers the right way continue to have a more diverse and inclusive uh
+45:1645 minutes, 16 secondsemployee base inste of teammates there's lots we can do to keep getting better we will not be bored anytime soon but I I
+45:2345 minutes, 23 secondsthink it's really I think it's a pretty amazing place to work but with ways that we're going to keep getting
+45:3045 minutes, 30 secondsbetter success and scale bring broad responsibility we started in our garage but we're not there anymore we are big
+Chapter 15: Success and scale
+45:3945 minutes, 39 secondswe impact the world and we are far from perfect we must be humble and thoughtful about even the secondary effects of our actions our local communities planet and
+45:4845 minutes, 48 secondsfuture Generations need us to be better every day we must begin each day with the determination to make better do better and be better for our customers
+45:5745 minutes, 57 secondsour employees our partners and the World At Large and we must end every day knowing we can do even more tomorrow leaders create more than they consume
+46:0646 minutes, 6 secondsand always leave things better than how they found them I think of this leadership Principle as largely being
+46:1346 minutes, 13 secondsgreat community members in the narrow and Broad communities in which we reside and we have to keep asking ourselves
+46:2246 minutes, 22 secondsconstantly whether the communities in which we reside are better off because we're there and if they're not then we need to take action about that and it's
+46:3046 minutes, 30 secondsnot just the jobs that we bring we bring a lot of jobs to a lot of communities but it's also the other contributions to the fabric of those communities things
+46:3946 minutes, 39 secondslike affordable housing where we've invested over $ 1.8 billion in affordable housing in you know uh in the
+46:4646 minutes, 46 secondsPuget Sound area or the Arlington Virginia area or the Nashville area or helping with the unhoused challenges we have in a lot of our cities if you look
+46:5446 minutes, 54 secondsin in in The puet Sound area with our partnership with Mary's place I think we're the only Corporation or company that I know that houses families
+47:0447 minutes, 4 secondsin our corporate buildings we have over 200 family members um housed overnight every night in our in our buildings and
+47:1147 minutes, 11 secondsover a thousand family members a year it's also helping with food security we've partnered with 35 different cities
+47:1947 minutes, 19 secondsum uh to serve over 10 million free meals to over 880,000 families in need it's helping with education you our our
+47:2847 minutes, 28 secondsphilanthropic educational efforts have impacted over 3.9 people in nine countries in the past year and our
+47:3647 minutes, 36 secondsAmazon future Engineer program uh has committed $16 million in over 400 scholarships to students who wouldn't
+47:4347 minutes, 43 secondsotherwise be able to go to college and pursue a a career in technology or how we use what we can uniquely do to help
+47:5247 minutes, 52 secondswith World crises if you think about natural disasters we we've delivered over 23 million relief items in 44
+48:0148 minutes, 1 secondunique incidents in this past year these are all things that we've done across the company to try and be better Community Partners over 150,000
+48:1148 minutes, 11 secondsamazonians in this last year have volunteered and efforts that we worked on together so we've always had a lot of individuals across the company who've
+48:1948 minutes, 19 secondsgiven back to their communities as a company we waited for several years until we were profitable to to be more
+48:2748 minutes, 27 secondsinvolved in our communities but if you look at the last number of years we have really changed how we interact with communities including being the top um
+48:3648 minutes, 36 secondscompany Giver to the Pu Sound area for the last couple years hire and develop the best leaders
+Chapter 16: Hire and develop the best
+48:4548 minutes, 45 secondsraise the performance bar with every High ear in promotion they recognize exceptional talent and willingly move them throughout the organization leaders
+48:5348 minutes, 53 secondsdevelop leaders and take seriously their role in coaching others we work on behalf of our people to invent mechanisms for development like
+49:0149 minutes, 1 secondcareer choice anybody who's ever been a part of building something big and world class and hard knows it's never an
+49:0949 minutes, 9 secondsindividual that does it it's always a team and a team is comprised of great people and by great I mean many of the
+49:1849 minutes, 18 secondsleadership principles that we've been talking about it's people who are smart who are right a lot who are inventive
+49:2549 minutes, 25 secondswho can look around corners and be be strategic and think big who are into the details who uh are are able to move
+49:3449 minutes, 34 secondsquickly who have high ownership who have the right customer obession that's what we mean by great people and those are
+49:4149 minutes, 41 secondsthe people we trying to find and those are the people that deliver the best results for customers it's part of the reason by the way that when we do hiring
+49:5049 minutes, 50 secondsLoops the individual interviewers each take a leadership principle that's how we Define great people and when you're in a hiring Loop and
+49:5849 minutes, 58 secondsyou're in a hiring meeting you have to ask yourself the team has to keep asking is this person at the bar do they raise
+50:0750 minutes, 7 secondsthe bar and if the answer is no you should not hire even if you have time pressure to hire people to get moving on
+50:1550 minutes, 15 secondsa project do not lower the bar the thing that matters most for customers and what we get done for the business and frankly
+50:2250 minutes, 22 secondsfor a lot of all of us who are inspired by the people we work with is to work with people we respect and admire do not
+50:3050 minutes, 30 secondslower the bar who we hire is one of the most important decisions we make every day every week every year the reality is
+50:3850 minutes, 38 secondsthat one half of the hire and developed leadership principes is about hiring the other is really about developing people and as a manager you have to be
+50:4750 minutes, 47 secondsorganized and thoughtful about what a person does well and what they need to grow one of the interesting things that's happened over the last several
+50:5550 minutes, 55 secondsyears is that I think for a lot of companies and for a lot of people it's been harder to give people more critical
+51:0251 minutes, 2 secondsfeedback it's really much more popular to tell people what they're great at and what their superpowers are and by the way that is really important to
+51:1051 minutes, 10 secondsrecognize but if you have great people and you have people who are truly hungry to learn and be curious and get better
+51:1751 minutes, 17 secondsthey want to know they need to know what their growth areas are and leaders and managers have to be good at coaching
+51:2651 minutes, 26 secondsit's not a right for you to be a manager you could be a really good individual contributor but it doesn't mean that you
+51:3451 minutes, 34 secondsshould be a manager it's a privilege to be a manager and part of that privilege comes with the responsibility for
+51:4151 minutes, 41 secondsthinking about and actively developing the people on your team and coaching them and I can tell you at least myself
+51:4951 minutes, 49 secondsand I know many people would say the same thing the managers I worked for who had the biggest impact in my career were
+51:5651 minutes, 56 secondsnot necessarily the ones that were the nicest to me I like when people were nice to me don't get me wrong but what really made the difference were those
+52:0452 minutes, 4 secondsleaders who recognized what I was good at but really identified where I needed to grow to get to where I wanted to get
+52:1152 minutes, 11 secondsand to realize my full potential and that's what we have to do as managers of people we want to help people grow and
+52:1852 minutes, 18 secondslearn and get to their full potential deliver results leaders focus on the key inputs
+Chapter 17: Deliver results
+52:2752 minutes, 27 secondsfor their businesses and deliver them with the right quality and in a timely fashion despite setbacks they rise to
+52:3552 minutes, 35 secondsthe occasion and never settle I intentionally wanted to end with this leadership principle because you can get
+52:4352 minutes, 43 secondseverything else that we've talked about right you can be customer obsessed you can be right a lot you can be inventive
+52:5052 minutes, 50 secondsyou can be strategic and think big you can you know dive deep you can be speedy you can have the right ownership you can
+52:5852 minutes, 58 secondshire the right teams and the reality is if you fail on delivering none of it matters where the rubber meets the road
+53:0753 minutes, 7 secondsfor customers is what you actually deliver for them and there are two macro forms of delivery there are outputs and
+53:1553 minutes, 15 secondsthere are inputs outputs are really high level metrics the ultimate output for a public company is your stock price and
+53:2353 minutes, 23 secondsother outputs are things like free cash flow or your Revenue your operating margin but it's very difficult to manage
+53:3053 minutes, 30 secondsthe outputs actively I remember um earlier in my career I had a manager and um I would sometimes go visit that
+53:3853 minutes, 38 secondsmanager and um he had an office a small office it was completely dark except for the light the glow from his monitor and
+53:4653 minutes, 46 secondsI would sometimes go to visit him and I would walk by and I'd see him go oh and I'd say what happened and he'd say well
+53:5253 minutes, 52 secondsI was looking at daily sales and we just went from being up 0.5 of 1% year-over year to being down 7 of 1% year-over
+54:0154 minutes, 1 secondyear and I always thought that was so odd I said well can you actively affect that by looking at the Monitor and he said no but it's really important and of
+54:1054 minutes, 10 secondscourse it's important because if you don't have the right outputs for the business then you don't really have a business but you cannot really actively
+54:1954 minutes, 19 secondsmanage the outputs what drives the outputs are the inputs those the actual initiatives that we're all pursu doing to change the customer experience in the
+54:2854 minutes, 28 secondsbusiness and that's what if you look at almost all our key accomplishments that we focus on as teams and across the Este
+54:3554 minutes, 35 secondsteam they're almost exclusively inputs because that's what can make a difference I'll say one last thing about
+54:4354 minutes, 43 secondsdelivery that I often see people get wrong which is there's so much work that goes into delivery you know you have to
+54:5154 minutes, 51 secondsdefine a product you have a working backwards document you you make several versions of that working backwards document you have to hire a team you
+54:5954 minutes, 59 secondshave you know there all sorts of changes along the way as you get into actually building the product implementing it that when you get to delivery and you
+55:0655 minutes, 6 secondsget to launch people take this deep breath and they kind of feel like they're done and the reality is that
+55:1555 minutes, 15 secondslaunch or delivery is not the Finish Line it's the starting line it actually gets you to the starting point where you
+55:2355 minutes, 23 secondshave something that you can actually build and make something meaningful out of very few of anything things I've ever seen be successful at Amazon have
+55:3155 minutes, 31 secondslaunched with an initial launch and all of a sudden become big Breakaway hits you always have to launch you have to see what customers react to you have to
+55:4055 minutes, 40 secondsget feedback from customers and you have to iterate and the very best companies and the very best teams are fast and
+55:4955 minutes, 49 secondsorganized about launching but then they're constantly iterating that's how you get you get seven eight nine launches where you're iterating quickly
+55:5755 minutes, 57 secondsand all of a sudden you wake up and you realize I have something really meaningful That Matters to customers that's what delivery looks like those
+56:0556 minutes, 5 secondsare a few words and and at least my take on our leadership principles as I said earlier being great of the leadership
+56:1356 minutes, 13 secondsprinciples is not a memorization exercise it's not a oneandone exercise it's something it's a practice it's something you have to work at constantly
+56:2256 minutes, 22 secondsand you have to ask questions and you have to try different things and you have to keep keep getting better at practicing these leadership principles but when we're great at this together
+56:3156 minutes, 31 secondsit's very very powerful this has been in my opinion one of the the most important secret sauces for Amazon our first 29
+56:3956 minutes, 39 secondsyears and I believe it will be so the next 29 years I look forward to working on it getting better and better at it together so thank you for taking the
+56:4756 minutes, 47 secondstime to listen
+

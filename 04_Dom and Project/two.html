@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DOM chai aur code two</title>
+</head>
+
+<body style="background-color: #212121; color: white; font-size: x-large; font-weight: 800;">
+    <ul class="language">
+        <li>Javascript</li>
+    </ul>
+</body>
+<script>
+    function addLanguage(languageName) {
+        const li = document.createElement("li")
+        li.append(document.createTextNode(languageName))
+        document.querySelector(".language").append(li)
+    }
+
+    addLanguage("python")
+    addLanguage("typescript")
+
+
+    //Edit 
+    const secondElement = document.querySelector("li:nth-child(2)")
+    const newLi = document.createElement("li")
+    // newLi.append(document.createTextNode("cpp"))
+    newLi.textContent = "cpp"
+    secondElement.replaceWith(newLi)
+    // we can also change the whole element by using the outerHTML
+
+    //remove 
+    //to remove the element, simply use the .remove()
+
+
+</script>
+
+</html>
