@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bind</title>
+</head>
+
+<body>
+    <button>Button clicked</button>
+</body>
+<script>
+    class React {
+        constructor() {
+            this.library = "React",
+                this.server = "https://localhost:3000"
+
+    // while using arrow function, we don't have to use .bind because it don't have their own "thsi" and it can get from its lexical scoping.
+    // while using normal function, we have to use .bind because normal function have their own "this" and it gets lost while we click button.
+
+            // document.querySelector('button').addEventListener("click", () => {
+            //     const server = "hii"
+            //     console.log("button clicked");
+            //     console.log(server); 
+            //     console.log(this.server);
+            // })
+
+            document.querySelector('button').addEventListener("click", this.handleClick.bind(this))
+        }
+
+        // handleClick = () => {
+        //     const server = "hii"
+        //     console.log("button clicked");
+        //     console.log(server);
+        //     console.log(this.server);
+        // }
+
+        handleClick() {
+            const server = "hii"
+            console.log("button clicked");
+            console.log(server);
+            console.log(this.server);
+        }
+    }
+
+    const reactOne = new React()
+
+</script>
+
+</html>

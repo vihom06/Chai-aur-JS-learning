@@ -206,14 +206,24 @@
 
 
 
-let object = {
+// let object = {
+//     name: "vikram",
+//     city: "mumbai",
+//     getInfo: function(){
+//         console.log(`${name} from ${city}`);
+//     }
+// }
+
+// console.log(object.name);
+// console.log(object.city); 
+// object.getInfo()
+// 'use strict'
+
+
+
+const user = {
     name: "vikram",
-    city: "mumbai",
-    getInfo: function(){
-        console.log(`${name} from ${city}`);
+    greet: () => {
+        console.log(this);
     }
 }
-
-console.log(object.name);
-console.log(object.city); 
-object.getInfo()
